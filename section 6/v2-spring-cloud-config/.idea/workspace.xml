@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/configserver" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0002101757019144" />
+      <entry key="MS500" value="1.352987960744304" />
+      <entry key="S2" value="4.990473188953887" />
+      <entry key="S5" value="10.41793041806755" />
+      <entry key="S10" value="14.192866400629233" />
+      <entry key="S30" value="19.295426139476564" />
+      <entry key="S60" value="26.577184899733204" />
+      <entry key="M2" value="38.044175384328845" />
+      <entry key="M5" value="54.8925778564611" />
+      <entry key="M10" value="70.6659725508597" />
+      <entry key="M15" value="82.58333928752639" />
+      <entry key="M30" value="104.5386429305486" />
+      <entry key="H1" value="122.68888990858612" />
+      <entry key="H2" value="134.599072534462" />
+      <entry key="H4" value="141.45431819494388" />
+      <entry key="D1" value="147.69124899736113" />
+      <entry key="W1" value="148.81173930944632" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.5140448349100674E-278" />
+      <entry key="S2" value="3.981926639814117E-70" />
+      <entry key="S5" value="1.7379500960726872E-28" />
+      <entry key="S10" value="1.3183133527627934E-14" />
+      <entry key="S30" value="2.3623244793391867E-5" />
+      <entry key="S60" value="0.004860374964499358" />
+      <entry key="M2" value="0.0697168587258933" />
+      <entry key="M5" value="0.34755622651763596" />
+      <entry key="M10" value="0.6412737305701637" />
+      <entry key="M15" value="0.844376553830171" />
+      <entry key="M30" value="1.2158383551160041" />
+      <entry key="H1" value="1.5302916341560715" />
+      <entry key="H2" value="1.7409559403708017" />
+      <entry key="H4" value="1.863698976814601" />
+      <entry key="D1" value="1.9762720865988639" />
+      <entry key="W1" value="1.9965845749846094" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9728584721278482" />
+      <entry key="MS500" value="1.345265994341643" />
+      <entry key="S2" value="4.983184177228006" />
+      <entry key="S5" value="10.411828344446427" />
+      <entry key="S10" value="14.188695615027358" />
+      <entry key="S30" value="19.293337225176096" />
+      <entry key="S60" value="26.58023344905597" />
+      <entry key="M2" value="38.11196667461652" />
+      <entry key="M5" value="55.23676810058976" />
+      <entry key="M10" value="71.30221001945834" />
+      <entry key="M15" value="83.42248221248246" />
+      <entry key="M30" value="105.75025116050806" />
+      <entry key="H1" value="124.21645528026222" />
+      <entry key="H2" value="136.33847539596312" />
+      <entry key="H4" value="143.3171875425629" />
+      <entry key="D1" value="149.66737491016218" />
+      <entry key="W1" value="150.80830280164972" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MtAjOWYWYrifp9WsfHdp08QaJ7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/SIDDHANT/OneDrive/Desktop/microservices/section 6/v2-spring-cloud-config",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="" />
+      <created>1796159624695</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796159624695</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
