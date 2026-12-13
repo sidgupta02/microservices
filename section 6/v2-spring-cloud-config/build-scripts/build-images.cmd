@@ -55,7 +55,7 @@ goto :eof
 for %%S in (%SERVICES%) do (
     echo ==^> Building image for %%S
     pushd "%PROJECT_ROOT%\%%S"
-    call mvn compile jib:dockerBuild
+    call mvnw.cmd compile jib:dockerBuild
     if errorlevel 1 (
         popd
         echo Build failed for %%S
@@ -86,20 +86,20 @@ for %%S in (%SERVICES%) do (
         > "%LOG_DIR%\%%S.worker.cmd" (
             echo @echo off
             echo cd /d "%PROJECT_ROOT%\%%S"
-            echo call mvn compile jib:dockerBuild ^> "%LOG_DIR%\%%S.log" 2^>^&1
+            echo call mvnw.cmd compile jib:dockerBuild ^> "%LOG_DIR%\%%S.log" 2^>^&1
             echo if not errorlevel 1 docker push "!IMAGE_REF!" ^>^> "%LOG_DIR%\%%S.log" 2^>^&1
-            echo echo %%errorlevel%% ^> "%LOG_DIR%\%%S.done"
+            echo ^>"%LOG_DIR%\%%S.done" echo %%errorlevel%%
         )
     ) else (
         > "%LOG_DIR%\%%S.worker.cmd" (
             echo @echo off
             echo cd /d "%PROJECT_ROOT%\%%S"
-            echo call mvn compile jib:dockerBuild ^> "%LOG_DIR%\%%S.log" 2^>^&1
-            echo echo %%errorlevel%% ^> "%LOG_DIR%\%%S.done"
+            echo call mvnw.cmd compile jib:dockerBuild ^> "%LOG_DIR%\%%S.log" 2^>^&1
+            echo ^>"%LOG_DIR%\%%S.done" echo %%errorlevel%%
         )
     )
-    echo ==^> Starting build for %%S (log: .build-logs\%%S.log)
-    start "build-%%S" /B cmd /c "%LOG_DIR%\%%S.worker.cmd"
+    echo ==^> Starting build for %%S ^(log: .build-logs\%%S.log^)
+    start "build-%%S" /B cmd /c call "%LOG_DIR%\%%S.worker.cmd"
 )
 
 :waitloop
@@ -114,7 +114,9 @@ if "!PENDING!"=="1" (
 
 set "FAILED="
 for %%S in (%SERVICES%) do (
+    set "RESULT="
     set /p RESULT=<"%LOG_DIR%\%%S.done"
+    set "RESULT=!RESULT: =!"
     if not "!RESULT!"=="0" (
         set "FAILED=!FAILED! %%S"
     )

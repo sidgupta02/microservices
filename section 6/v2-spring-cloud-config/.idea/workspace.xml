@@ -4,14 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="" />
+    <list default="true" id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/accounts/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/accounts/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build-scripts/build-images.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/build-scripts/build-images.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver" beforeDir="false" afterPath="$PROJECT_DIR$/configserver" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/classes/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/classes/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.digest" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.digest" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.id" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.id" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.json" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose/docker-compose.yml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/configserver" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -22,61 +36,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0002101757019144" />
-      <entry key="MS500" value="1.352987960744304" />
-      <entry key="S2" value="4.990473188953887" />
-      <entry key="S5" value="10.41793041806755" />
-      <entry key="S10" value="14.192866400629233" />
-      <entry key="S30" value="19.295426139476564" />
-      <entry key="S60" value="26.577184899733204" />
-      <entry key="M2" value="38.044175384328845" />
-      <entry key="M5" value="54.8925778564611" />
-      <entry key="M10" value="70.6659725508597" />
-      <entry key="M15" value="82.58333928752639" />
-      <entry key="M30" value="104.5386429305486" />
-      <entry key="H1" value="122.68888990858612" />
-      <entry key="H2" value="134.599072534462" />
-      <entry key="H4" value="141.45431819494388" />
-      <entry key="D1" value="147.69124899736113" />
-      <entry key="W1" value="148.81173930944632" />
+      <entry key="MS100" value="1.0472778234899658" />
+      <entry key="MS500" value="1.9274715847663204" />
+      <entry key="S2" value="2.6508192739749585" />
+      <entry key="S5" value="3.0411142677822083" />
+      <entry key="S10" value="3.79559396331809" />
+      <entry key="S30" value="5.3811998991299195" />
+      <entry key="S60" value="6.089951931538434" />
+      <entry key="M2" value="6.548964293219417" />
+      <entry key="M5" value="9.045670281805208" />
+      <entry key="M10" value="16.135818589209656" />
+      <entry key="M15" value="21.79342375853814" />
+      <entry key="M30" value="33.666030071551795" />
+      <entry key="H1" value="61.569683077879894" />
+      <entry key="H2" value="121.78591479745488" />
+      <entry key="H4" value="198.73809867328876" />
+      <entry key="D1" value="323.14084377414184" />
+      <entry key="W1" value="353.5881677337042" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.5140448349100674E-278" />
-      <entry key="S2" value="3.981926639814117E-70" />
-      <entry key="S5" value="1.7379500960726872E-28" />
-      <entry key="S10" value="1.3183133527627934E-14" />
-      <entry key="S30" value="2.3623244793391867E-5" />
-      <entry key="S60" value="0.004860374964499358" />
-      <entry key="M2" value="0.0697168587258933" />
-      <entry key="M5" value="0.34755622651763596" />
-      <entry key="M10" value="0.6412737305701637" />
-      <entry key="M15" value="0.844376553830171" />
-      <entry key="M30" value="1.2158383551160041" />
-      <entry key="H1" value="1.5302916341560715" />
-      <entry key="H2" value="1.7409559403708017" />
-      <entry key="H4" value="1.863698976814601" />
-      <entry key="D1" value="1.9762720865988639" />
-      <entry key="W1" value="1.9965845749846094" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="6.7261E-319" />
+      <entry key="S30" value="8.761671670144323E-107" />
+      <entry key="S60" value="9.360380157955287E-54" />
+      <entry key="M2" value="3.059473836782282E-27" />
+      <entry key="M5" value="2.478898698507353E-11" />
+      <entry key="M10" value="4.9844806650583105E-6" />
+      <entry key="M15" value="2.976805658164203E-4" />
+      <entry key="M30" value="0.023870636367890326" />
+      <entry key="H1" value="0.36152851293667915" />
+      <entry key="H2" value="1.7164627325670068" />
+      <entry key="H4" value="3.890969839345296" />
+      <entry key="D1" value="7.816605076976205" />
+      <entry key="W1" value="8.820318395357846" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9728584721278482" />
-      <entry key="MS500" value="1.345265994341643" />
-      <entry key="S2" value="4.983184177228006" />
-      <entry key="S5" value="10.411828344446427" />
-      <entry key="S10" value="14.188695615027358" />
-      <entry key="S30" value="19.293337225176096" />
-      <entry key="S60" value="26.58023344905597" />
-      <entry key="M2" value="38.11196667461652" />
-      <entry key="M5" value="55.23676810058976" />
-      <entry key="M10" value="71.30221001945834" />
-      <entry key="M15" value="83.42248221248246" />
-      <entry key="M30" value="105.75025116050806" />
-      <entry key="H1" value="124.21645528026222" />
-      <entry key="H2" value="136.33847539596312" />
-      <entry key="H4" value="143.3171875425629" />
-      <entry key="D1" value="149.66737491016218" />
-      <entry key="W1" value="150.80830280164972" />
+      <entry key="MS100" value="0.9405457656592766" />
+      <entry key="MS500" value="1.8990006500300463" />
+      <entry key="S2" value="2.6424163142493464" />
+      <entry key="S5" value="3.0374563882599173" />
+      <entry key="S10" value="3.793456845734517" />
+      <entry key="S30" value="5.380268832856508" />
+      <entry key="S60" value="6.0894373554017935" />
+      <entry key="M2" value="6.548691250768737" />
+      <entry key="M5" value="9.045529939241176" />
+      <entry key="M10" value="16.135709310934114" />
+      <entry key="M15" value="21.793616662985063" />
+      <entry key="M30" value="33.68969513865793" />
+      <entry key="H1" value="61.93052174424348" />
+      <entry key="H2" value="123.50112762614866" />
+      <entry key="H4" value="202.6277829337631" />
+      <entry key="D1" value="330.9570442303602" />
+      <entry key="W1" value="362.4084214863802" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -88,30 +102,69 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/SIDDHANT/OneDrive/Desktop/microservices/section 6/v2-spring-cloud-config",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Accounts.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.AccountsApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Cards.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Configserver.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Loans.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/SIDDHANT/OneDrive/Desktop/microservices/section 6/v2-spring-cloud-config&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
   }
-}]]></component>
-  <component name="RunManager">
+}</component>
+  <component name="RunManager" selected="Spring Boot.Configserver">
+    <configuration name="Accounts" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="accounts" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.accounts.AccountsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Cards" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="cards" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.cards.CardsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Configserver" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="configserver" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.configserver.ConfigserverApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Loans" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="loans" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.loans.LoansApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
       <deployment type="docker-compose.yml">
         <settings />
       </deployment>
       <method v="2" />
     </configuration>
+    <list>
+      <item itemvalue="Spring Boot.Configserver" />
+      <item itemvalue="Spring Boot.Cards" />
+      <item itemvalue="Spring Boot.Accounts" />
+      <item itemvalue="Spring Boot.Loans" />
+    </list>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>

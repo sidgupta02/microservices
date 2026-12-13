@@ -6,7 +6,7 @@ spring:
     name: accounts
   profiles:
     active:
-      - "prod"
+      - "qa"
   datasource:
     url: "jdbc:h2:mem:testdb"
     driverClassName: "org.h2.Driver"
