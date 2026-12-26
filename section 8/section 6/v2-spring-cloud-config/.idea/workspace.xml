@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver" beforeDir="false" afterPath="$PROJECT_DIR$/configserver" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/classes/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/classes/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.digest" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.digest" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.id" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.id" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/jib-image.json" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/jib-image.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/configserver/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/configserver/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.035798739449612" />
+      <entry key="MS500" value="2.8046254248925027" />
+      <entry key="S2" value="8.215478834724339" />
+      <entry key="S5" value="12.859290073166937" />
+      <entry key="S10" value="15.761419036944023" />
+      <entry key="S30" value="20.756594333662346" />
+      <entry key="S60" value="27.95630435623553" />
+      <entry key="M2" value="38.29747541407389" />
+      <entry key="M5" value="54.11574955202126" />
+      <entry key="M10" value="67.7948190510723" />
+      <entry key="M15" value="76.50762084011889" />
+      <entry key="M30" value="92.49866167959814" />
+      <entry key="H1" value="122.35314971435814" />
+      <entry key="H2" value="183.4269146958306" />
+      <entry key="H4" value="261.6176074293561" />
+      <entry key="D1" value="389.0641020881544" />
+      <entry key="W1" value="420.4206742284865" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="1.1680676005632461E-110" />
+      <entry key="S60" value="1.080771761549699E-55" />
+      <entry key="M2" value="3.287509333142189E-28" />
+      <entry key="M5" value="1.015656564344535E-11" />
+      <entry key="M10" value="3.1905383256244062E-6" />
+      <entry key="M15" value="2.210954724496434E-4" />
+      <entry key="M30" value="0.020572102542547807" />
+      <entry key="H1" value="0.335621594616557" />
+      <entry key="H2" value="1.6538192755917518" />
+      <entry key="H4" value="3.8193081520067063" />
+      <entry key="D1" value="7.792425214601702" />
+      <entry key="W1" value="8.816415397065676" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0005299342976763" />
+      <entry key="MS500" value="2.78609800655198" />
+      <entry key="S2" value="8.202177911175427" />
+      <entry key="S5" value="12.851027276775918" />
+      <entry key="S10" value="15.7563474071095" />
+      <entry key="S30" value="20.7533317637825" />
+      <entry key="S60" value="27.95304213010449" />
+      <entry key="M2" value="38.2948133557387" />
+      <entry key="M5" value="54.11421077809254" />
+      <entry key="M10" value="67.79390853906152" />
+      <entry key="M15" value="76.50717851247265" />
+      <entry key="M30" value="92.51875032018822" />
+      <entry key="H1" value="122.68797419253505" />
+      <entry key="H2" value="185.07945041925197" />
+      <entry key="H4" value="265.4356138161864" />
+      <entry key="D1" value="396.85611725738227" />
+      <entry key="W1" value="429.2370240569259" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MtAjOWYWYrifp9WsfHdp08QaJ7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.Accounts.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.AccountsApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Cards.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Configserver.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.Loans.executor&quot;: &quot;Debug&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/SIDDHANT/OneDrive/Desktop/microservices/section 6/v2-spring-cloud-config&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Spring Boot.Configserver">
+    <configuration name="Accounts" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="accounts" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.accounts.AccountsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Cards" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="cards" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.cards.CardsApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Configserver" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="configserver" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.configserver.ConfigserverApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Loans" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+      <module name="loans" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.eazybytes.loans.LoansApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
+      <deployment type="docker-compose.yml">
+        <settings />
+      </deployment>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.Configserver" />
+      <item itemvalue="Spring Boot.Cards" />
+      <item itemvalue="Spring Boot.Accounts" />
+      <item itemvalue="Spring Boot.Loans" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1ee0a9e3-98ba-45c5-9a4c-10e7f0e8979a" name="Changes" comment="" />
+      <created>1796159624695</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796159624695</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

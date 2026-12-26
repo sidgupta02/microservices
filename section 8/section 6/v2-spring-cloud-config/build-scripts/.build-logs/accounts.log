@@ -1,0 +1,1345 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.eazybytes:accounts >-----------------------
+[INFO] Building accounts 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ accounts ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ accounts ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- jib:3.5.2:dockerBuild (default-cli) @ accounts ---
+[WARNING] 'mainClass' configured in 'maven-jar-plugin' is not a valid Java class: ${start-class}
+[INFO] 
+[INFO] Containerizing application to Docker daemon as nightwalker2019/accounts:s6...
+[WARNING] Base image 'eclipse-temurin:25-jre' does not use a specific image digest - build may not be reproducible
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper (file:/C:/Users/SIDDHANT/.m2/repository/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar)
+WARNING: Please consider reporting this to the maintainers of class com.google.common.util.concurrent.AbstractFuture$UnsafeAtomicHelper
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[INFO] Executing tasks:
+[INFO] [                              ] 0.0% complete
+[INFO] > building image to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [                              ] 0.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [                              ] 0.0% complete
+[INFO] > trying mirrors
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==                            ] 5.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==                            ] 5.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==                            ] 5.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > launching application layer builders
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==                            ] 5.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > building dependencies layer
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===                           ] 10.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > launching application layer builders
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===                           ] 10.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > building classes layer
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===                           ] 10.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > building classes layer
+[INFO] > building resources layer
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=====                         ] 15.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > building resources layer
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [======                        ] 20.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > launching application layer builders
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [======                        ] 20.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] > building jvm arg files layer
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========                      ] 25.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] The base image requires auth. Trying again for eclipse-temurin:25-jre...
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[WARNING] 
+[WARNING] The credential helper (docker-credential-desktop) has nothing for server URL: registry-1.docker.io
+
+Got output:
+
+credentials not found in native keychain
+
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[WARNING] 
+[WARNING] The credential helper (docker-credential-desktop) has nothing for server URL: registry.hub.docker.com
+
+Got output:
+
+credentials not found in native keychain
+
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] Using credentials from Docker config (C:\Users\SIDDHANT\.docker\config.json) for eclipse-temurin:25-jre
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] 
+[INFO] 
+[INFO] Using base image with digest: sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a
+[INFO] Executing tasks:
+[INFO] [=========                     ] 30.0% complete
+[INFO] > pulling base image manifest and container config
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========                    ] 32.5% complete
+[INFO] > pulling base image manifest and container config
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========                    ] 32.5% complete
+[INFO] > pulling platform-specific manifests and conta...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========                    ] 33.8% complete
+[INFO] > pulling platform-specific manifests and conta...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========                    ] 33.8% complete
+[INFO] > pull container configuration sha256:a13993803...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========                   ] 35.0% complete
+[INFO] > pulling base image manifest
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > building image to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > scheduling obtaining base images layers
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > launching base image layer pullers
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > checking base image layer sha256:061e132f6062...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > checking base image layer sha256:061e132f6062...
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:07873f573b71...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============                  ] 40.0% complete
+[INFO] > checking base image layer sha256:061e132f6062...
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:07873f573b71...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=============                 ] 43.3% complete
+[INFO] > checking base image layer sha256:061e132f6062...
+[INFO] > scheduling building manifests
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============                ] 46.7% complete
+[INFO] > launching base image layer pullers
+[INFO] > scheduling building manifests
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============                ] 46.7% complete
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:298e56ea5cfc...
+[INFO] > checking base image layer sha256:246fc3f175b8...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============                ] 46.7% complete
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:298e56ea5cfc...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===============               ] 50.0% complete
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:298e56ea5cfc...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [================              ] 53.3% complete
+[INFO] > launching base image layer pullers
+[INFO] > scheduling building manifests
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [================              ] 53.3% complete
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:01c096456c16...
+[INFO] > checking base image layer sha256:4f4fb700ef54...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [================              ] 53.3% complete
+[INFO] > scheduling building manifests
+[INFO] > checking base image layer sha256:01c096456c16...
+[INFO] > checking base image layer sha256:4f4fb700ef54...
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==================            ] 60.0% complete
+[INFO] > scheduling building manifests
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==================            ] 60.0% complete
+[INFO] > scheduling building manifests
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==================            ] 60.0% complete
+[INFO] > building image format
+[INFO] 
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==================            ] 60.0% complete
+[INFO] > building image format
+[INFO] 
+[INFO] 
+[INFO] Container entrypoint set to [java, -cp, @/app/jib-classpath-file, com.eazybytes.accounts.AccountsApplication]
+[INFO] Executing tasks:
+[INFO] [==================            ] 60.0% complete
+[INFO] > building image format
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.0% complete
+[INFO] > building image to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 80.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 81.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 81.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 81.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [========================      ] 81.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 81.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 81.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 82.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 82.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 82.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 82.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 82.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 83.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 84.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [=========================     ] 85.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 85.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 86.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 87.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 88.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==========================    ] 88.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 88.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 88.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 88.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 88.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 89.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 90.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 90.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 90.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 90.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 90.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 91.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 91.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 91.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 91.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [===========================   ] 91.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 91.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 91.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 92.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 93.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================  ] 94.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 95.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 95.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 95.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 95.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 95.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.1% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 96.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 97.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 97.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 97.4% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 97.7% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 98.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [============================= ] 98.3% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 98.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 98.9% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 99.2% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 99.5% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 99.6% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 99.8% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 100.0% complete
+[INFO] > loading to Docker daemon
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 100.0% complete
+[INFO] 
+[INFO] 
+[INFO] 
+[INFO] Executing tasks:
+[INFO] [==============================] 100.0% complete
+[INFO] 
+[INFO] 
+[INFO] Built image to Docker daemon as nightwalker2019/accounts:s6
+[INFO] Executing tasks:
+[INFO] [==============================] 100.0% complete
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  37.487 s
+[INFO] Finished at: 2026-12-13T12:54:45+05:30
+[INFO] ------------------------------------------------------------------------
+The push refers to repository [docker.io/nightwalker2019/accounts]
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+07873f573b71: Waiting
+061e132f6062: Waiting
+061e132f6062: Mounted from library/rabbitmq
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Waiting
+07873f573b71: Mounted from library/rabbitmq
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+246fc3f175b8: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+01c096456c16: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Waiting
+4f4fb700ef54: Layer already exists
+246fc3f175b8: Pushed
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Waiting
+298e56ea5cfc: Pushed
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+e3de60ae21aa: Waiting
+01c096456c16: Pushed
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+d41d04d7be5c: Waiting
+9e4c8a601b18: Waiting
+d41d04d7be5c: Pushed
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Waiting
+9e4c8a601b18: Pushed
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+c7d278dc5810: Waiting
+e3de60ae21aa: Pushed
+c7d278dc5810: Pushed
+s6: digest: sha256:0e0d5de94ebbb4f2ffe1183f75e9fd71faee52dc25f466286db3634946c1aa7f size: 1888
